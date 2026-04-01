@@ -30,7 +30,7 @@ The Game Manager acts as the central coordinator of global state. It tracks time
 #
 
 ### UI Management
-![UI Management System](https://github.com/CSG-3523/.github/blob/main/wiki-imgs/campcraft-system-uiManagment.png)
+![UI Management System](https://github.com/CSG-3523/.github/blob/main/docs/imgs/campcraft-system-uiManagment.png)
 #
 ### Player Controller
 
