@@ -1,1 +1,1 @@
-Welcome to the CampCraft wiki!
+Welcome to the .github wiki!
