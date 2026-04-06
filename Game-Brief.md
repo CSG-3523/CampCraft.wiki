@@ -28,9 +28,9 @@
 -   **Combat / Non-lethal Tools:** Left mouse click
 -   **Pause / Inventory:** ESC
 
+### High-Level Crafting Table
 |Item / Tool | Required Materials | Effect / Purpose
 -- | -- | --
-Stick | Wood | Basic crafting component
 Knife | Wood + Flint | Enables harvesting & advanced crafting
 Campfire | Wood + Stone | Provides warmth and cooking
 Fishing Rod | Wood + Rope | Collects food efficiently
@@ -40,7 +40,7 @@ Shelter Upgrade | Wood + Rope + Stone | Improves protection and storage|
 ## **Game Flow**
 
 -   **Start Screen:** Splash screen, title, buttons for Play, Options, Quit.
--   **Main Gameplay:** Explore, gather resources, craft tools and shelter, manage survival meters, interact with wildlife. Randomized encounters with animals provide variety and challenge.
+-   **Main Gameplay:** Explore, gather resources, craft tools and shelter, manage survival meters, and interact with wildlife. Randomized encounters with animals provide variety and challenge.
 -   **End Screen:** Displays survival score, crafting achievements, and game stats (longest survival time, resources collected). Option to restart or quit.
 
 ## **Game End Conditions**
