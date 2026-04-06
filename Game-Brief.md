@@ -28,7 +28,7 @@
 -   **Combat / Non-lethal Tools:** Left mouse click
 -   **Pause / Inventory:** ESC
 
-### High-Level Crafting Table
+### Example Crafting Recipes
 |Item / Tool | Required Materials | Effect / Purpose
 -- | -- | --
 Knife | Wood + Flint | Enables harvesting & advanced crafting
