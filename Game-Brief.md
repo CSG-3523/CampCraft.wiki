@@ -1,42 +1,49 @@
-### **Game Level Requirements:**  
-- **Minimum of 2 levels**: One focusing on early survival (gathering food and basic shelter), and another for exploration and resource management in more dangerous areas with hostile wildlife.  
-- **HUD**: Displays inventory, health, crafting progress, and hunger/thirst levels.  
-- **Third-Person Controller**: Standard third-person view for navigating the environment.  
-- **Randomly Generated Resource Locations**: Adds replayability by varying the resources in each playthrough.  
-- **Tutorial Section**: Introduces crafting, survival mechanics, and essential gameplay elements.  
-- **Menu and End Scenes**: Includes a main menu and a results screen showing survival progress, crafted items, and objectives completed.  
+[See Concept Document](https://github.com/CSG-3523/CampCraft/wiki/Concept-Document)
 
-### **Game Objects:**  
-- **Resource Nodes**: Wood, stone, berries, water sources.  
-- **Crafting Tools**: Flint, sticks, rope, flare guns, slingshots.  
-- **Wildlife**: Animals such as deer (non-hostile), wolves, and bears (hostile).  
-- **Shelters and Campsites**: Temporary shelters the player can build for resting and crafting.  
-- **Health and Status Items**: Bandages, food, and water to maintain survival stats.  
+## **Game Level Requirements**
 
-### **Game Controls:**  
-- **Movement**: WASD for movement, mouse for camera control.  
-- **Interact**: E to pick up items, interact with objects.  
-- **Crafting Menu**: Tab to open inventory, right-click to craft items.  
-- **Combat**: Left mouse click to use non-lethal weapons (e.g., slingshot, flare gun).  
-- **Pause/Inventory**: ESC to pause, view inventory, and map.  
+-   **Minimum of 2 levels:**
+    1.  Early survival (gather food and basic shelter).
+    2.  Exploration and resource management in more dangerous areas with hostile wildlife.
+-   **HUD:** Displays inventory, health, crafting progress, and hunger/thirst levels.
+-   **Third-Person Controller:** Standard third-person view for navigating the environment.
+-   **Randomized Resource Locations:** Adds replayability.
+-   **Tutorial Section:** Introduces crafting, survival mechanics, and essential gameplay elements.
+-   **Menus / End Scenes:** Main menu and results screen showing survival progress, crafted items, and completed objectives.
 
-### **Game Flow and Mechanics:**
+## **Game Objects (High-Level)**
 
-#### **Start Screen:**  
-- Splash screen with game title and background music.  
-- Button options: Play, Options, Quit.  
+-   **Resource Nodes:** Wood, stone, berries, water.
+-   **Crafting Tools:** Flint, sticks, rope, flare guns, slingshots.
+-   **Wildlife:** Non-hostile (deer) and hostile (wolves, bears).
+-   **Shelters / Campsites:** Temporary shelters for resting, crafting, and storage.
+-   **Health & Status Items:** Bandages, food, water.
 
-#### **Main Gameplay:**  
-- The player begins by exploring the forest to gather resources like wood, food, and water.  
-- The game includes a day/night cycle, with nighttime posing additional survival challenges (e.g., lower visibility, cold).  
-- Players craft tools and shelter to survive and defend themselves against hostile wildlife.  
-- Randomized encounters with animals provide variety and challenge.  
+## **Game Controls**
 
-#### **End Screen:**  
-- Displays the player’s survival score, crafting achievements, and game stats (e.g., longest survival time).  
-- Option to restart or quit the game.  
+-   **Movement:** WASD
+-   **Camera:** Mouse control
+-   **Interact:** E to pick up items or interact
+-   **Crafting Menu:** Tab to open inventory, right-click to craft items
+-   **Combat / Non-lethal Tools:** Left mouse click
+-   **Pause / Inventory:** ESC
 
-### **Game End Conditions:**  
-The game ends when players reach a significant survival milestone (e.g., crafting the ultimate shelter) or after a set period. Players win by successfully surviving the entire experience and crafting the ultimate defensive tool or potion.
+|Item / Tool | Required Materials | Effect / Purpose
+-- | -- | --
+Stick | Wood | Basic crafting component
+Knife | Wood + Flint | Enables harvesting & advanced crafting
+Campfire | Wood + Stone | Provides warmth and cooking
+Fishing Rod | Wood + Rope | Collects food efficiently
+Shelter Upgrade | Wood + Rope + Stone | Improves protection and storage|
 
 
+## **Game Flow**
+
+-   **Start Screen:** Splash screen, title, buttons for Play, Options, Quit.
+-   **Main Gameplay:** Explore, gather resources, craft tools and shelter, manage survival meters, interact with wildlife. Randomized encounters with animals provide variety and challenge.
+-   **End Screen:** Displays survival score, crafting achievements, and game stats (longest survival time, resources collected). Option to restart or quit.
+
+## **Game End Conditions**
+
+-   Game ends when player reaches a significant survival milestone (e.g., crafting the ultimate shelter) or after a set period.
+-   Victory is achieved by successfully surviving and crafting the ultimate defensive tool or survival upgrade.
