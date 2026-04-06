@@ -47,3 +47,5 @@ Shelter Upgrade | Wood + Rope + Stone | Improves protection and storage|
 
 -   Game ends when player reaches a significant survival milestone (e.g., crafting the ultimate shelter) or after a set period.
 -   Victory is achieved by successfully surviving and crafting the ultimate defensive tool or survival upgrade.
+
+## Sample Concept Art
