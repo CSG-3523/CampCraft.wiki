@@ -49,3 +49,4 @@ Shelter Upgrade | Wood + Rope + Stone | Improves protection and storage|
 -   Victory is achieved by successfully surviving and crafting the ultimate defensive tool or survival upgrade.
 
 ## Sample Concept Art
+![Camp Craft Concept Art](https://github.com/CSG-3523/CampCraft/blob/main/docs/imgs/Gemini_CampCraft_conceptArt.png)
