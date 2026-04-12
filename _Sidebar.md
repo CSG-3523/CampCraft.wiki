@@ -39,6 +39,7 @@
   - [System Architecture](https://github.com/CSG-3523/CampCraft/wiki/System-Architecture)
   - [Core Gameplay](https://github.com/CSG-3523/CampCraft/wiki/Core-Gameplay)
   - [Objects & Entities](https://github.com/CSG-3523/CampCraft/wiki/Objects-Entities)
+     - [Items](Item-System)
   - [Level Design](https://github.com/CSG-3523/CampCraft/wiki/Level-Design)
   - [System Index](https://github.com/CSG-3523/CampCraft/wiki/System-Index)
 
