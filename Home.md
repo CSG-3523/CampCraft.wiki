@@ -1,3 +1,5 @@
+# Camp Craft
+
 Camp Craft invites players to explore a living forest, manage survival needs, craft tools, and form harmonious relationships with nature. Players experience the balance of challenge and creativity while engaging with a dynamic ecosystem that responds to their actions.
 
 
