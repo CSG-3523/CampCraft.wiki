@@ -26,6 +26,17 @@
  ### Game Objective
   Players explore a living forest, manage survival metrics (food, water, warmth, stamina), craft tools and campsite upgrades, and interact harmoniously with wildlife to thrive in the wilderness.
 
+### Gameplay Loop (High-Level)
+ - **Set Up Base Camp** – Establish a central campsite to serve as your home, organize tools, and store resources
+ - **Explore** – Venture into the forest to gather materials, discover wildlife, and locate hidden resources
+ - **Collect Resources** – Harvest food, wood, and materials necessary for survival and crafting
+ - **Return to Base / Craft** – Use collected materials to craft tools, upgrade your camp, or prepare for future expeditions
+ - **React to Environment** – Adjust strategies for weather changes, nightfall, or wildlife encounters using non-lethal and clever tactics
+ - **Recover** – Restore energy, warmth, and supplies while observing the forest and planning the next day
+ - **Repeat** – Continue the cycle, progressively expanding exploration, crafting options, and interactions with the living forest
+
+## Creative Direction
+
   ### Premise
  You are a passionate nature enthusiast who has decided to return to your roots and see how long you can survive alone in the forest. Armed only with basic knowledge and your wits, you must rely on exploration, observation, and crafting skills to meet your survival needs. The forest is alive with its day/night cycle, changing weather, and wildlife, which will challenge your ingenuity. You’ll need to adapt to the environment, form safe strategies for interacting with creatures, and gradually transform your campsite into a thriving home. Survival isn’t about combat, it’s about cleverness, preparation, and harmony with nature.
 
@@ -40,11 +51,4 @@
  -   Stylized shaders for water, foliage, and interactive objects that give the world a cozy but immersive aesthetic
  -   Wildlife and resources are visually distinct, with cues for discovery and interaction
 
- ### Gameplay Loop (High-Level)
- - **Set Up Base Camp** – Establish a central campsite to serve as your home, organize tools, and store resources
- - **Explore** – Venture into the forest to gather materials, discover wildlife, and locate hidden resources
- - **Collect Resources** – Harvest food, wood, and materials necessary for survival and crafting
- - **Return to Base / Craft** – Use collected materials to craft tools, upgrade your camp, or prepare for future expeditions
- - **React to Environment** – Adjust strategies for weather changes, nightfall, or wildlife encounters using non-lethal and clever tactics
- - **Recover** – Restore energy, warmth, and supplies while observing the forest and planning the next day
- - **Repeat** – Continue the cycle, progressively expanding exploration, crafting options, and interactions with the living forest
+ 
