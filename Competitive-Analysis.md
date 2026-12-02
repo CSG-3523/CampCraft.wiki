@@ -50,102 +50,78 @@ These four games offer useful examples of the features *Camp Craft* wants to bri
 | *Stardew Valley* | ConcernedApe | Farming / Life Simulation RPG | 2016 | PC, Steam Deck, Switch, PlayStation, Xbox, iOS, Android | [Steam Store Page](https://store.steampowered.com/app/413150/Stardew_Valley/) |
 | *Spiritfarer* | Thunder Lotus Games | Cozy Management / Exploration | 2020 | PC, Steam Deck, Switch, PlayStation, Xbox, iOS, Android | [Steam Store Page](https://store.steampowered.com/app/972660/Spiritfarer_Farewell_Edition/) |
 ---
-
 ## 3. Individual Game Analysis
 
-Analyze each comparable game to understand its design, player experience, and relevance to your project.
+### Dredge
 
-Repeat this section for each selected game.
+| Category | Analysis |
+| --- | --- |
+| **Game Information** | **Developer:** Black Salt Games<br>**Release:** 2023<br>**Genre:** Fishing Adventure / Light Survival<br>**Platforms:** PC, Steam Deck, Switch, PlayStation, Xbox, iOS<br>**Reference:** Over 1 million copies sold and a 95% "Overwhelmingly Positive" Steam rating across approximately 48,700 reviews (Black Salt Games, 2023; Markan, 2026a). |
+| **Overview** | Players explore a mysterious group of islands by boat, catching fish, collecting resources, and upgrading their vessel. Daytime exploration is relatively safe, but darkness and fog bring new hazards (Black Salt Games, 2023). |
+| **Gameplay & Experience** | The main loop is simple: explore, gather resources, return to harbor, sell, and upgrade. Players manage cargo space, time, and environmental risks without relying on traditional combat. This creates a good balance of relaxing activities and tension. |
+| **Visual & Audio Direction** | Stylized 3D environments, moody lighting, and fog create a distinct atmosphere. Ambient music, water sounds, creaking wood, and warning effects help build tension. |
+| **Strengths** | Strong exploration and upgrade loop; environmental challenges create tension without combat; short expeditions work well for handheld play. |
+| **Weaknesses** | The dark horror theme may not appeal to players looking for a bright, relaxing experience. Once the boat is fully upgraded, some challenges become less meaningful, and customization is limited. |
+| **Relevance to Camp Craft** | *Camp Craft* can borrow the idea of heading out to explore and gather before returning to a safe base. It can use changing weather and nightfall to create light survival challenges while keeping the world bright, welcoming, and focused on wildlife rather than horror. |
 
-### [Comparable Game Title]
+### Animal Crossing: New Horizons
 
-**Game Information**
+| Category | Analysis |
+| --- | --- |
+| **Game Information** | **Developer:** Nintendo EPD<br>**Release:** 2020 (Switch 2 Edition and 3.0 Update in 2026)<br>**Genre:** Life Simulation<br>**Platforms:** Nintendo Switch, Nintendo Switch 2<br>**Reference:** Approximately 49.91 million registered players and over 83 million franchise sales (Nintendo EPD, 2020; Icon-Era, 2026). |
+| **Overview** | Players move to a deserted island and slowly turn it into a personalized home. They gather resources, craft tools and furniture, collect wildlife, and get to know their animal neighbors (Nintendo EPD, 2020). |
+| **Gameplay & Experience** | Gathering, crafting, decorating, and completing small goals drive progression. There are no survival meters or major failure states, so players can take their time and focus on creativity and customization. |
+| **Visual & Audio Direction** | Bright, colorful 3D visuals, expressive characters, and playful animations make the world approachable. Relaxing music, changing with the time of day, and cheerful sound effects support the cozy atmosphere. |
+| **Strengths** | Excellent customization and crafting; strong sense of ownership over the environment; charming wildlife and a relaxed pace. |
+| **Weaknesses** | The lack of survival challenges may leave players wanting more meaningful resource decisions. Crafting can also involve repetitive menus, and the game is limited to Nintendo platforms. |
+| **Relevance to Camp Craft** | *Camp Craft* can take inspiration from its relaxed atmosphere, wildlife, and campsite customization while adding survival needs like food, water, warmth, and stamina. It also brings this style of gameplay to PC and Steam Deck. |
 
-- **Developer:** [Developer]
-- **Release Year:** [Year]
-- **Genre:** [Genre]
-- **Platform:** [Platform]
-- **Reference:** [Website, store page, or other source]
+### Stardew Valley
 
-#### Game Overview
+| Category | Analysis |
+| --- | --- |
+| **Game Information** | **Developer:** ConcernedApe<br>**Release:** 2016<br>**Genre:** Farming / Life Simulation RPG<br>**Platforms:** PC, Steam Deck, Switch, PlayStation, Xbox, iOS, Android<br>**Reference:** Over 50 million copies sold as of February 2026, including more than 26 million on PC (ConcernedApe, 2016, 2026). |
+| **Overview** | Players inherit an overgrown farm and turn it into a thriving home. Along the way, they grow crops, gather resources, explore, craft equipment, and build relationships with the townspeople (ConcernedApe, 2016). |
+| **Gameplay & Experience** | Players balance daily activities with limited stamina and time. Gathering resources leads to better tools, crafting stations, and new opportunities. Short daily tasks and larger goals encourage players to keep coming back. |
+| **Visual & Audio Direction** | Colorful pixel art changes with the seasons, giving the world a familiar and nostalgic feel. Seasonal music, weather sounds, and simple effects make everyday activities satisfying. |
+| **Strengths** | Strong crafting and progression systems; resources have several uses; a rewarding gameplay loop that supports both short and long sessions. |
+| **Weaknesses** | The fast daily clock and 2:00 AM cutoff can make the game feel rushed. Combat is also part of mine exploration, which may not appeal to players looking for a completely peaceful experience. |
+| **Relevance to Camp Craft** | *Camp Craft* can use similar resource and crafting progression, along with stamina management. However, it can offer more flexible pacing and replace combat and strict time penalties with preparation, survival needs, and non-lethal wildlife interactions. |
 
-Briefly describe the game, its premise, and its primary objectives.
+### Spiritfarer
 
-#### Core Gameplay & Mechanics
-
-Describe the main gameplay activities, mechanics, and systems.
-
-Consider:
-- What does the player do most often?
-- What are the primary mechanics?
-- How does the game challenge or reward the player?
-- What makes its gameplay distinctive?
-
-#### Player Experience
-
-Examine the experience the game creates for its players.
-
-Consider:
-- What motivates players to continue playing?
-- What emotions or experiences does the game encourage?
-- How does it maintain player engagement?
-- How does it communicate information and provide feedback?
-
-#### Visual & Audio Direction
-
-Describe the game's visual identity and audio direction.
-
-Consider:
-- What art style does it use?
-- How do its colors, environments, and characters support the experience?
-- How does music and sound design contribute to atmosphere and gameplay?
-
-#### Strengths
-
-Identify the game's strongest design elements and explain why they work well.
-
-#### Weaknesses & Limitations
-
-Identify areas where the game could be improved or where its design may create limitations for certain players.
-
-Support your observations with examples rather than relying only on personal preference.
-
-#### Relevance to Our Game
-
-Explain what your team can learn from this game.
-
-- Which ideas, mechanics, or approaches could inform your design?
-- What would you approach differently?
-- Does this game reveal an opportunity for your project to stand out?
-
+| Category | Analysis |
+| --- | --- |
+| **Game Information** | **Developer:** Thunder Lotus Games<br>**Release:** 2020<br>**Genre:** Cozy Management / Exploration<br>**Platforms:** PC, Steam Deck, Switch, PlayStation, Xbox, iOS, Android<br>**Reference:** Over 1 million copies sold and a 94% "Very Positive" Steam rating across approximately 47,700 reviews (Thunder Lotus Games, 2020; Markan, 2026b). |
+| **Overview** | Players take on the role of Stella, a ferrymaster to the deceased. They explore islands, gather resources, build and upgrade a houseboat, and care for the spirits traveling with them (Thunder Lotus Games, 2020). |
+| **Gameplay & Experience** | Gathering, crafting, cooking, and upgrading the boat make up much of the gameplay. There is no combat; instead, players build relationships by learning what each character needs and making them feel at home. |
+| **Visual & Audio Direction** | Hand-drawn animation, warm colors, and expressive characters give the game a welcoming look. Its orchestral soundtrack and gentle environmental sounds add to the emotional atmosphere. |
+| **Strengths** | Shows how caring for other characters can be a central gameplay activity; strong sense of progression through building and upgrading a shared home. |
+| **Weaknesses** | Some gathering activities become repetitive, and the themes of loss and grief can feel heavier than a typical cozy game. Progression also depends heavily on scripted story quests. |
+| **Relevance to Camp Craft** | *Camp Craft* can build on its ideas of care and non-violent interaction by letting players observe, help, and befriend forest wildlife. It can also use campsite upgrades to give players a visible sense of progress while keeping the experience more open-ended. |
 ---
-
 ## 4. Comparative Analysis
 
-Now compare your selected games to identify common design patterns, differences, and opportunities.
-
-Use the table below to examine how the games approach important aspects of game design. Include your own game as a point of comparison.
-
-| Design Area | Comparable Game 1 | Comparable Game 2 | Comparable Game 3 | Our Game |
-|---|---|---|---|---|
-| Core Gameplay | [Description] | [Description] | [Description] | [Our approach] |
-| Unique Mechanics | [Description] | [Description] | [Description] | [Our approach] |
-| Player Progression | [Description] | [Description] | [Description] | [Our approach] |
-| Visual Direction | [Description] | [Description] | [Description] | [Our approach] |
-| Player Experience | [Description] | [Description] | [Description] | [Our approach] |
-| Target Audience | [Description] | [Description] | [Description] | [Our audience] |
+| Design Area | *Dredge* | *Animal Crossing* | *Stardew Valley* | *Spiritfarer* | ⭐ *Camp Craft* |
+| --- | --- | --- | --- | --- | --- |
+| **Core Gameplay** | Boat exploration, fishing, resource gathering, and upgrades (Black Salt Games, 2023) | Gathering, crafting, decorating, and social interaction (Nintendo EPD, 2020) | Farming, foraging, crafting, and resource management (ConcernedApe, 2016) | Exploration, gathering, crafting, and caring for companions (Thunder Lotus Games, 2020) | Forest exploration, survival needs, crafting, and campsite building |
+| **Unique Mechanics** | Fog, darkness, and panic create environmental challenges | Island customization, wildlife collecting, and real-time seasons | Stamina management, seasonal cycles, and crafting chains | Character relationships, caregiving, and modular base building | Wildlife interaction, changing weather, and survival without combat |
+| **Progression** | Upgrade the boat to reach new areas | Expand and customize the island and home | Improve tools, skills, and farm | Expand the boat and help spirit companions | Turn a basic campsite into a comfortable, customized forest home |
+| **Visual Style** | Stylized 3D with dark, moody lighting | Bright, colorful, and playful 3D | Colorful pixel art with seasonal changes | Warm, hand-drawn 2D animation | Bright, low-poly 3D with natural colors and clear visual cues |
+| **Player Experience** | Relaxing exploration mixed with tension | Relaxed, creative, and open-ended | Rewarding progression with some time pressure | Relaxing and relationship-focused, with emotional themes | Relaxed wilderness exploration with light survival challenges |
+| **Target Audience** | Adventure and cozy-horror fans | Cozy and life-simulation fans | Farming and life-simulation fans | Cozy management and story-focused players | Young adults (18–25) who enjoy exploration, crafting, and low-stress survival |
 
 ### Comparative Findings
 
-Summarize the most important patterns and differences you discovered.
+Looking across these games, a few patterns stand out:
 
-Consider:
-- What features or mechanics are common across these games?
-- What approaches are particularly successful?
-- What design choices make individual games stand out?
-- What gaps, limitations, or opportunities did you identify?
-- How does your game differ from these existing experiences?
+- **A home base gives players a reason to keep exploring.** Each game gives players a place to return to, improve, and make their own. *Camp Craft* can use the campsite in the same way, giving players a reason to gather resources and explore new areas (Black Salt Games, 2023; ConcernedApe, 2016; Nintendo EPD, 2020; Thunder Lotus Games, 2020).
 
+- **Cozy and survival gameplay rarely meet in the middle.** *Animal Crossing* and *Spiritfarer* focus on relaxed gameplay with little survival pressure. *Dredge* and *Stardew Valley* add challenges, but use horror elements or time pressure. *Camp Craft* can offer food, water, warmth, and weather challenges without making survival overly punishing.
+
+- **Wildlife can be more than something to collect.** Games like *Animal Crossing* focus on collecting animals, while *Spiritfarer* shows how caring for others can create meaningful connections. *Camp Craft* can build on this by making wildlife observation, trust, and peaceful interactions part of the gameplay.
+
+- **There is room for a 3D cozy survival game on PC and Steam Deck.** *Animal Crossing* offers much of the customization and relaxed gameplay that fits this audience, but is limited to Nintendo platforms. *Camp Craft* can bring some of those ideas to PC and Steam Deck while adding exploration and survival mechanics.
 ---
 
 ## 5. Market Opportunities
