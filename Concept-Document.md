@@ -51,4 +51,5 @@
  -   Stylized shaders for water, foliage, and interactive objects that give the world a cozy but immersive aesthetic
  -   Wildlife and resources are visually distinct, with cues for discovery and interaction
 
- 
+**Sample Concept Art**
+![Camp Craft Concept Art](https://github.com/CSG-3523/CampCraft/blob/main/docs/imgs/Gemini_CampCraft_conceptArt.png)
