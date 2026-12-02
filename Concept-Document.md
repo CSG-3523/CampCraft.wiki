@@ -16,7 +16,7 @@
 
  **Player Type:** Curious, achievement-oriented, and creativity-driven players who enjoy discovery, strategy, and immersion in a dynamic world.
 
- **Player Experience Goals (PX Goals):**
+### Player Experience Goals (PX Goals)
  - **Experience impact from their actions:** Players see the forest respond to their choices through crafting, befriending wildlife, and environmental changes.
  - **Engage in strategic decision-making:** Managing survival meters and resource gathering encourages thoughtful planning without high-stress penalties.
  - **Enjoy immersive exploration:** Dynamic day/night cycles, weather, and wildlife interactions create a living, reactive world.
