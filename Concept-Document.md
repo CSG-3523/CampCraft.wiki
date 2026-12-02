@@ -52,4 +52,24 @@
  -   Wildlife and resources are visually distinct, with cues for discovery and interaction
 
 **Sample Concept Art**
-![Camp Craft Concept Art](https://github.com/CSG-3523/CampCraft/blob/main/docs/imgs/Gemini_CampCraft_conceptArt.png)
+
+<img src="https://github.com/CSG-3523/CampCraft/blob/main/docs/imgs/Gemini_CampCraft_conceptArt.png" width="600px" height="auto" alt="Camp Craft Sample Concept Art">
+
+### **Audio Direction**
+- Cozy, relaxing soundtrack with gentle acoustic, orchestral, and ambient elements
+- Dynamic music that subtly changes with the time of day and environment
+- Immersive forest ambience featuring birdsong, rustling leaves, wind, flowing water, and wildlife
+- Distinct animal sounds that communicate wildlife presence and behavior
+- Satisfying, stylized sound effects for gathering, crafting, building, and interacting with objects
+- Dynamic weather audio, including rainfall, wind, and distant thunder
+- Playful, approachable sound design that complements the low-poly art style and reinforces the cozy atmosphere
+
+### Additional Creative Considerations
+
+- **Tone:** Wholesome, lighthearted, and adventurous. Survival should feel rewarding and relaxing rather than stressful or punishing.
+- **Gameplay Philosophy:** Emphasize creativity, preparation, exploration, and resourcefulness over combat, danger, or competition.
+- **Progression:** Gradually transform a simple campsite into a comfortable, personalized forest home through crafting, building, and exploration.
+- **Player Freedom:** Encourage experimentation and multiple approaches to gathering resources, crafting items, and interacting with the environment.
+- **World Interaction:** Create a world that feels alive and reactive, rewarding curiosity and observation through environmental discoveries and wildlife encounters.
+- **Storytelling:** Favor environmental storytelling and player-driven experiences over a heavily scripted narrative. Let the world communicate its history and personality through exploration.
+- **Accessibility:** Use clear visual and audio feedback, readable environmental cues, and intuitive interactions to make gameplay approachable.
