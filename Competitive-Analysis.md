@@ -3,71 +3,52 @@
 
 ## Overview
 
-A competitive analysis examines existing games that share similarities with your project. These may include games with similar genres, gameplay mechanics, target audiences, themes, visual styles, or player experiences.
+This analysis aims to understand the existing market, identify what comparable games do well, recognize opportunities and limitations, and determine how _Camp Craft_ can offer a distinct experience.
 
-The purpose of this analysis is to understand the existing market, identify what comparable games do well, recognize opportunities and limitations, and determine how your game can offer a distinct experience.
-
-The comparative analysis has been used to inform the design decisions and support the direction established in the [Concept Document](Concept-Document).
+The comparative analysis has been used to inform the design decisions and support the direction established in the Concept Document.
 
 ---
 
 ## 1. Market Overview
 
-Before examining individual games, research the broader market for your game's genre, platform, and intended audience. This provides context for understanding where your game fits within the industry.
-
 ### Industry & Genre Research
 
-Investigate relevant industry data, player preferences, and market trends.
+The global video game market is projected to reach **$213.9 billion in 2026**, a 6.1% increase from the previous year (Buijsman, 2026). The indie game market is also growing, with a projected value of **$15.90 billion in 2026** and an expected annual growth rate of 14.96% through 2031. PC accounts for **57.02%** of the indie market, making it an important platform for independent developers (Mordor Intelligence, 2026).
 
-Consider questions such as:
+Cozy games, especially those focused on crafting and simulation, have also gained popularity:
 
-- How popular is your game's genre?
-- Which genres are most commonly played by your intended audience?
-- What platforms are most commonly used by players in this market?
-- What player demographics or behaviors are associated with the genre?
-- Are there noticeable trends or changes in player preferences?
-- Are there opportunities or underserved audiences within this market?
-
-Use credible industry reports, consumer surveys, storefront data, and other relevant research.
+- **Genre Growth:** Between January and September 2026, **1,041 games tagged "Cozy"** were released on Steam, a **143% increase** over the same period in 2025 (Steam Page Analyzer, 2026a). Despite the growing competition, cozy games perform well, with **11% reaching 1,000 reviews**, compared to the overall Steam average of 4.2%.
+- **Genre Performance:** Crafting games have the strongest performance within the cozy category, with **30% reaching 1,000 or more reviews**, followed by farming sims (27.8%) and life sims (24.4%) (Steam Page Analyzer, 2026b).
+- **Player Demographics:** According to the Entertainment Software Association (ESA, 2026), **212.3 million Americans** play video games weekly. Among adult players, **66% play to relax or pass the time**, while another 66% play for fun. These motivations align well with Camp Craft's focus on relaxation, creativity, and low-stress progression.
+- **Market Opportunity:** Cozy farming and life simulation games, such as *Stardew Valley* and *Animal Crossing*, have established audiences, while survival games often focus on combat, danger, and punishing mechanics. Camp Craft aims to bring these experiences closer together by offering survival mechanics and resource management within a more peaceful setting focused on exploration, crafting, wildlife, and building a home in nature.
 
 ### Market Research Findings
 
-Summarize the findings most relevant to your game. Include statistics, charts, or other supporting evidence when available.
-
 | Research Finding | Source | Relevance to Our Game |
-|---|---|---|
-| [Finding or statistic] | [Report or source] | [What this suggests about our game or audience] |
-| [Finding or statistic] | [Report or source] | [What this suggests about our game or audience] |
-| [Finding or statistic] | [Report or source] | [What this suggests about our game or audience] |
-
-**Suggested Research Sources:**
-
-- [Entertainment Software Association (ESA)](https://www.theesa.com/resources/essential-facts-about-the-us-video-game-industry/)
-- [Newzoo](https://newzoo.com/)
-- [Circana](https://www.circana.com/)
-- [Steam Charts](https://steamcharts.com/)
-- [SteamDB](https://steamdb.info/)
-
-Not every source or research category will apply to every project. Focus on information that helps explain your game's intended market.
+| --- | --- | --- |
+| The global games market is projected to reach **$213.9B in 2026**. The indie market is expected to reach **$15.90B**, with PC accounting for **57.02%** of it. | (Buijsman, 2026; Mordor Intelligence, 2026) | Supports launching *Camp Craft* on PC, where there is a strong market for indie games. |
+| **1,041 Cozy games** launched on Steam by September 2026, up **143%** from the same period in 2025. Even with more competition, 11% reach 1,000+ reviews, compared to the Steam average of 4.2%. | (Steam Page Analyzer, 2026a) | There is room for successful cozy games, but *Camp Craft* needs to stand out. Its mix of cozy gameplay and wilderness survival gives it a distinct angle. |
+| Crafting games have a **30% success rate** for reaching 1,000+ reviews. Games priced at **$20 or more** reach that mark at a rate of 45.2%. | (Steam Page Analyzer, 2026a, 2026b) | Shows strong interest in crafting-focused games and suggests there may be room for a more substantial indie experience. |
+| **66% of U.S. players** say they play to relax or relieve stress. In 2025, **90% of ESRB ratings** were E, E10+, or T. | (ESA, 2026) | Supports *Camp Craft*'s relaxed, non-lethal approach, with accessible gameplay that doesn't rely on combat or high-pressure survival. |
 
 ---
-
 ## 2. Comparable Games
 
-Identify games that provide useful points of comparison for your project.
+These four games offer useful examples of the features *Camp Craft* wants to bring together, including exploration, crafting, resource management, customization, and peaceful interactions with the world.
 
-Comparable games do not have to match your game in every way. A game might be relevant because it shares a genre, mechanic, target audience, visual direction, or particular player experience.
-
-Select approximately **3–5 comparable games** that offer meaningful insights into your project.
+1. ***Dredge*** — Combines exploration and light survival challenges with a relaxing core gameplay loop (Black Salt Games, 2023).
+2. ***Animal Crossing: New Horizons*** — Offers approachable gathering, crafting, customization, and a relaxed pace (Nintendo EPD, 2020).
+3. ***Stardew Valley*** — Shows how resource gathering, crafting, time management, and steady progression can keep players engaged (ConcernedApe, 2016).
+4. ***Spiritfarer*** — Demonstrates non-combat gameplay built around gathering resources, upgrading a mobile home, and forming meaningful relationships (Thunder Lotus Games, 2020).
 
 ### Comparable Game List
 
 | Game Title | Developer | Genre | Release Year | Platform | Reference |
-|---|---|---|---|---|---|
-| [Game Title] | [Developer] | [Genre] | [Year] | [Platform] | [Link] |
-| [Game Title] | [Developer] | [Genre] | [Year] | [Platform] | [Link] |
-| [Game Title] | [Developer] | [Genre] | [Year] | [Platform] | [Link] |
-
+| --- | --- | --- | --- | --- | --- |
+| *Dredge* | Black Salt Games | Cozy Horror / Exploration | 2023 | PC, Steam Deck, Switch, PlayStation, Xbox, iOS | [Steam Store Page](https://store.steampowered.com/app/1562430/DREDGE/) |
+| *Animal Crossing: New Horizons* | Nintendo EPD | Life Simulation | 2020 | Nintendo Switch, Nintendo Switch 2 | [Nintendo Official Page](https://www.nintendo.com/us/store/products/animal-crossing-new-horizons-switch/) |
+| *Stardew Valley* | ConcernedApe | Farming / Life Simulation RPG | 2016 | PC, Steam Deck, Switch, PlayStation, Xbox, iOS, Android | [Steam Store Page](https://store.steampowered.com/app/413150/Stardew_Valley/) |
+| *Spiritfarer* | Thunder Lotus Games | Cozy Management / Exploration | 2020 | PC, Steam Deck, Switch, PlayStation, Xbox, iOS, Android | [Steam Store Page](https://store.steampowered.com/app/972660/Spiritfarer_Farewell_Edition/) |
 ---
 
 ## 3. Individual Game Analysis
