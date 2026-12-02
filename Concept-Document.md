@@ -42,7 +42,7 @@
 
  ### Setting / Theme
  -   **Theme:** Cozy survival—exploration, creativity, and harmony with nature
- -   **Style:** Bright, playful, child-friendly visuals; clear feedback for successful actions
+ -   **Style:** Bright, playful, approachable visuals; clear feedback for successful actions
  -   **Environment:** One large open-world forest with clearings, trees, trails, and possibly ponds; wildlife and resource locations are scattered throughout. Additional areas may be added later for expansion.
 
  ### Art Style
