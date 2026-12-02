@@ -126,50 +126,37 @@ Looking across these games, a few patterns stand out:
 
 ## 5. Market Opportunities
 
-Use your research to identify opportunities for your game and determine how those findings should influence its design.
-
 ### Opportunities to Stand Out
 
-Describe how your game could distinguish itself from comparable games.
+1. **A More Relaxed Approach to Wilderness Survival:** *Camp Craft* brings together the resource management and exploration of survival games with the relaxed pace of cozy sims. Players still need to manage food, water, warmth, and weather, but without combat, permadeath, or punishing time limits.
 
-Consider:
-- What experiences are missing or underrepresented?
-- Could existing mechanics be combined or approached differently?
-- Are there opportunities to better serve your intended audience?
-- What could make your game memorable or distinctive?
+2. **Wildlife Interaction Instead of Combat:** Rather than hunting animals for resources, players can observe wildlife, learn its behaviors, respect its territory, and build trust through peaceful interactions. This makes wildlife an important part of the experience and encourages players to connect with the forest.
+
+3. **A Customizable 3D Campsite:** *Camp Craft* combines the colorful, approachable style of cozy games like *Animal Crossing* with 3D exploration and survival mechanics. A customizable campsite, low-poly environments, and streamlined crafting help create a distinct experience for PC and Steam Deck players.
 
 ### Design Decisions
 
-Document the design decisions that result from your research.
-
 | Research Finding | Design Opportunity | Decision for Our Game |
-|---|---|---|
-| [What you discovered] | [An opportunity or potential improvement] | [What your team will do] |
-| [What you discovered] | [An opportunity or potential improvement] | [What your team will do] |
-| [What you discovered] | [An opportunity or potential improvement] | [What your team will do] |
-
-Not every observation needs to result in a design change. Explain why a finding is relevant, and document decisions that meaningfully influence your project.
+| --- | --- | --- |
+| Crafting games have a **30% success rate** for reaching 1,000+ reviews on Steam (Steam Page Analyzer, 2026b). Games like *Animal Crossing* and *Spiritfarer* also show the appeal of building and improving a personal home (Nintendo EPD, 2020; Thunder Lotus Games, 2020). | Make campsite building an important part of both survival and creative expression. | Let players customize and expand their campsite with useful upgrades such as insulated shelters, rain catchers, and drying racks. |
+| Strict time limits in games like *Stardew Valley* can create pressure, while environmental challenges in *Dredge* show how the world itself can create tension (ConcernedApe, 2016; Black Salt Games, 2023). | Keep survival decisions meaningful without making players feel rushed. | Use forgiving survival meters, clear warnings for changing conditions, and ways to recover at camp. |
+| Comparable games often focus on collecting wildlife or avoiding dangerous encounters. *Spiritfarer* shows how non-violent interactions and caring for others can create meaningful gameplay (Thunder Lotus Games, 2020). | Make wildlife interaction a defining feature of *Camp Craft*. | Give animals recognizable behaviors, such as curious, cautious, or hungry. Players can use crafted lures, shelters, and quiet observation to build trust and discover more about the forest. |
+| PC accounts for **57.02% of the indie game market** (Mordor Intelligence, 2026). | Make the game comfortable to play on both desktop and handheld devices. | Design readable environments, clear visual feedback, an icon-based HUD, and full controller support for PC and Steam Deck. |
 
 ---
 
 ## 6. References & Sources
 
-Document all sources used throughout your competitive analysis. This includes industry reports, market statistics, game websites, storefront pages, reviews, interviews, and other research materials.
-
-| Source | Author / Organization | Publication Date | Link |
-|---|---|---|---|
-| [Source Title] | [Author or Organization] | [Date] | [URL] |
-| [Source Title] | [Author or Organization] | [Date] | [URL] |
-
-Use a consistent citation format and provide enough information for someone else to locate each source.
-
----
-
-## Analysis Guidelines
-
-- **Choose meaningful comparisons:** Select games that provide useful insights into your project, not simply games that share the same genre.
-- **Research before making assumptions:** Use credible sources and observable examples to support your findings.
-- **Analyze design decisions:** Explain why a game's mechanics, systems, and presentation work rather than simply describing or reviewing the game.
-- **Consider your intended audience:** Evaluate games in relation to the players your project is designed to reach.
-- **Identify actionable opportunities:** Use your findings to inform actual design decisions.
-- **Keep research current:** Revisit your analysis when your project's direction or intended audience changes.
+* Black Salt Games. (2023). *DREDGE* [Video game]. Team17. [https://store.steampowered.com/app/1562430/DREDGE/](https://store.steampowered.com/app/1562430/DREDGE/)
+* Buijsman, M. (2026, August 13). *Newzoo's global games market report 2026*. Newzoo. [https://newzoo.com/reports/newzoo-s-global-games-market-report-2026](https://newzoo.com/reports/newzoo-s-global-games-market-report-2026)
+* ConcernedApe. (2016). *Stardew Valley* [Video game]. ConcernedApe. [https://store.steampowered.com/app/413150/Stardew_Valley/](https://store.steampowered.com/app/413150/Stardew_Valley/)
+* ConcernedApe. (2026, February). *Stardew Valley press kit & sales milestones*. Stardew Valley Official Website. [https://www.stardewvalley.net/press/](https://www.stardewvalley.net/press/)
+* Entertainment Software Association. (2026, June 3). *2026 essential facts about the U.S. video game industry*. [https://www.theesa.com/resources/essential-facts-about-the-us-video-game-industry/2026-data/](https://www.theesa.com/resources/essential-facts-about-the-us-video-game-industry/2026-data/)
+* Icon-Era. (2026, June 20). *Animal Crossing: New Horizons live statistics & platform data*. [https://icon-era.com/statistics/animal-crossing-new-horizons/](https://icon-era.com/statistics/animal-crossing-new-horizons/)
+* Markan. (2026a, December). *DREDGE Steam revenue, reviews & sales statistics*. SteamDB / Steam Store Data. [https://store.steampowered.com/app/1562430/DREDGE/](https://store.steampowered.com/app/1562430/DREDGE/)
+* Markan. (2026b, November). *Spiritfarer: Farewell Edition Steam revenue, reviews & sales statistics*. SteamDB / Steam Store Data. [https://store.steampowered.com/app/972660/Spiritfarer_Farewell_Edition/](https://store.steampowered.com/app/972660/Spiritfarer_Farewell_Edition/)
+* Mordor Intelligence. (2026, January 29). *Indie game market size, growth forecast, demand & trends 2026–2031*. [https://www.mordorintelligence.com/industry-reports/indie-game-market](https://www.mordorintelligence.com/industry-reports/indie-game-market)
+* Nintendo EPD. (2020). *Animal Crossing: New Horizons* [Video game]. Nintendo. [https://www.nintendo.com/us/store/products/animal-crossing-new-horizons-switch/](https://www.nintendo.com/us/store/products/animal-crossing-new-horizons-switch/)
+* Steam Page Analyzer. (2026a, September 27). *Cozy games on Steam in 2026: 1,041 releases and where the odds are*. [https://www.steampageanalyzer.com/blog/cozy-games-steam-2026-niche-report](https://www.steampageanalyzer.com/blog/cozy-games-steam-2026-niche-report)
+* Steam Page Analyzer. (2026b, September 27). *Cozy games on Steam: 2026 niche data*. [https://www.steampageanalyzer.com/niches/cozy](https://www.steampageanalyzer.com/niches/cozy)
+* Thunder Lotus Games. (2020). *Spiritfarer: Farewell Edition* [Video game]. Thunder Lotus Games. [https://store.steampowered.com/app/972660/Spiritfarer_Farewell_Edition/](https://store.steampowered.com/app/972660/Spiritfarer_Farewell_Edition/)
